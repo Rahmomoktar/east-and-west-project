@@ -1,0 +1,20 @@
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\bin\Debug\East and west managment system.exe.config
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\bin\Debug\East and west managment system.exe
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\bin\Debug\East and west managment system.pdb
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\bin\Debug\Guna.UI2.dll
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East and west managment system.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Admin_Dashboard.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Splash.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Login_Form.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Properties.Resources.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East and west managment system.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East and west managment system.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East and.5B4BE875.Up2Date
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East and west managment system.exe
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East and west managment system.pdb
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Company.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Customer.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Employees_Form.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Salary_Form.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Vehicles.resources
+C:\Users\hp\Desktop\east and west project\East and west managment system\East and west managment system\obj\Debug\East_and_west_managment_system.Drivers_form.resources

@@ -1,0 +1,280 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\salary form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\salary form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\employees form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\employees form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|c:\\users\\hp\\desktop\\east and west project\\east and west managment system\\east and west managment system\\admin dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\admin dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\login form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\login form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\login form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\login form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\splash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\splash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\splash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\splash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\admin dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\admin dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\salary form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\salary form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\drivers form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\drivers form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\east and west managment system\\employees form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{273F384B-DCF3-401E-8835-23690CD8A364}|East and west managment system\\East and west managment system.csproj|solutionrelative:east and west managment system\\employees form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Customer.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Customer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Customer.cs [Design]",
+              "RelativeToolTip": "East and west managment system\\Customer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T14:00:01.411Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Vehicles.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Vehicles.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Vehicles.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Vehicles.cs",
+              "RelativeToolTip": "East and west managment system\\Vehicles.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAlwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T15:44:43.286Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Admin Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Admin Dashboard.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Admin Dashboard.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Admin Dashboard.cs [Design]",
+              "RelativeToolTip": "East and west managment system\\Admin Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-26T15:36:49.956Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Admin Dashboard.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Admin Dashboard.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Admin Dashboard.cs*",
+              "RelativeToolTip": "East and west managment system\\Admin Dashboard.cs*",
+              "ViewState": "AgIAAIAAAAAAAAAAAIAwwIoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T05:10:35.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Company.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Company.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Company.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Company.cs [Design]",
+              "RelativeToolTip": "East and west managment system\\Company.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T16:50:22.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Drivers form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Drivers form.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Drivers form.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Drivers form.cs [Design]",
+              "RelativeToolTip": "East and west managment system\\Drivers form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T04:52:36.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Vehicles.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Vehicles.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Vehicles.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Vehicles.cs [Design]",
+              "RelativeToolTip": "East and west managment system\\Vehicles.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T14:24:51.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Salary Form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Salary Form.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Salary Form.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Salary Form.cs [Design]*",
+              "RelativeToolTip": "East and west managment system\\Salary Form.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T07:23:42.84Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Customer.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Customer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Customer.cs",
+              "RelativeToolTip": "East and west managment system\\Customer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAvwC8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T14:38:21.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employees Form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Employees Form.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Employees Form.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Employees Form.cs [Design]",
+              "RelativeToolTip": "East and west managment system\\Employees Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-30T13:35:39.223Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employees Form.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Employees Form.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Employees Form.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Employees Form.cs",
+              "RelativeToolTip": "East and west managment system\\Employees Form.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAewCsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T06:54:49.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login Form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Login Form.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Login Form.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Login Form.cs [Design]",
+              "RelativeToolTip": "East and west managment system\\Login Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-26T15:28:32.061Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Salary Form.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Salary Form.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Salary Form.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Salary Form.cs*",
+              "RelativeToolTip": "East and west managment system\\Salary Form.cs*",
+              "ViewState": "AgIAABQAAAAAAAAAAIAwwDUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T08:46:22.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login Form.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Login Form.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Login Form.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Login Form.cs",
+              "RelativeToolTip": "East and west managment system\\Login Form.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T16:58:12.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Splash.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Splash.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Splash.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Splash.cs",
+              "RelativeToolTip": "East and west managment system\\Splash.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T14:42:36.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Splash.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Splash.cs",
+              "RelativeDocumentMoniker": "East and west managment system\\Splash.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\east and west project\\East and west managment system\\East and west managment system\\Splash.cs [Design]",
+              "RelativeToolTip": "East and west managment system\\Splash.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-26T15:26:04.91Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
